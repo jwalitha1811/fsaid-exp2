@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width,initial-scale=1.0">
+    <title>Dashboard-Full Stack AI Lab</title>
+</head>
+<body>
+    <div class="auth-container">
+        <hl>Welcome to Dashboard</hl>
+        <p>You are logged in as:<strong>{{email }}</strong></p>
+        {% with messages=get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category,message in messages %}
+                    <divclass="alertalert-{{category }}">{{message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        <ahref="/logout"class="btn">Logout</a>
+    </diy>
+</body>
+</html>
